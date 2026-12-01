@@ -1,5 +1,5 @@
 # 2026-12-01 KST: Author-owned documentation and metadata additionally licensed under Apache-2.0; see RIGHTS.md. Third-party rights unchanged.
-# PRIVATE DRAFT: confirm third-party numerical data rights and author release/attestation before submission.
+# Release candidate: numerical provenance and unresolved third-party rights are recorded in RIGHTS.md.
 version: v0.4
 project:
   name: A certified CGL Schwartz witness for the strict EP1 upper bound
@@ -25,7 +25,7 @@ sources:
   - Cheolmin Kim
   type: manuscript
   relationship: formalizes
-  location: Appendix A, EP1 upper endpoint. Manuscript v0.2.4 (unpublished at preparation).
+  location: Appendix A, EP1 upper endpoint. Manuscript v0.2.5 (unpublished at preparation).
 - title: Fourier optimization and Montgomery’s pair correlation conjecture
   authors:
   - Emanuel Carneiro
@@ -50,7 +50,7 @@ status:
     Drive-returned frozen source) verified 84 implementation modules plus the independent Challenge, 8
     Comparator contracts, Lean, NanoDa and con-ron; each con-ron run accepted 54,184 declarations including
     dependencies. The original proof scope and permitted axioms are unchanged. Historical Work 13 verification
-    is separate. A/B external registry acceptance and independent human review remain pending.'
+    is separate. External registry acceptance and independent human review remain pending.'
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -70,7 +70,7 @@ automation:
       certification, verification and manuscript preparation. Per-lemma model attribution, exact versions
       for all sessions, token counts and total expenditure were not recorded. The author must confirm
       their personal review and responsibilities before submission. Work 16 performed module-system porting
-      and two local clean three-kernel replays; Work 17 prepares source-preserving release materials.
+      and two local clean three-kernel replays; Work 17 prepared source-preserving release materials.
       No new proof run in Work 17.
   spend_usd: not tracked
 fidelity:
@@ -84,8 +84,8 @@ review:
   reviewers: []
   notes: Self-assessed, with recorded local machine checks and source preservation. No independent human
     proof-step audit, priority certification or Palomar verdict is claimed. Author must personally confirm
-    responsibility and submission declarations. This is a private submission draft pending rights and
-    release approval.
+    responsibility and submission declarations. The author has selected a factual-data attribution approach for the included CGL numerical values.
+    No separate redistribution permission or definitive legal clearance is asserted. See RIGHTS.md.
 alignment:
   statements:
   - source: Real part of the Fourier integral with exp(−2πixu).

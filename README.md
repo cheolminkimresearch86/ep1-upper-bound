@@ -1,11 +1,22 @@
 # EP1 unconditional strict upper bound
 
-For the original full CMR EP1 class, a normalized Schwartz witness gives C₁ < 6604/5000 = 1.3208, unconditionally.
+This substantive Lean 4 formalization certifies the strict upper bound C₁ < 6604/5000 = 1.3208 for the original full Carneiro–Milinovich–Ramos EP1 problem. It verifies a normalized real Schwartz witness of strict cost below that threshold, the nonemptiness and lower boundedness of the normalized ratio set, and the strict infimum bound. The result is unconditional. The CGL test and CMR upper endpoint are prior work; the contribution here is their formal certification, not a claim of a new numerical upper bound.
 
-**PRIVATE REGISTRY STAGING — RIGHTS-HOLD. DO NOT PUSH OR SUBMIT YET.** This contains the complete Work 16 R2 frozen mathematical source, with added explanatory material and a draft `formalization.yaml`. `FROZEN_SOURCE_SHA256SUMS` is the unchanged original source manifest; `SHA256SUMS` lists all files in this staging package except itself. Use `sha256sum -c SHA256SUMS` and `sha256sum -c FROZEN_SOURCE_SHA256SUMS` to check both.
+## Formal statements and verification
 
-License update (2026-12-01 KST): Apache-2.0 also applies to author-owned licensable explanatory material and metadata; existing CC BY 4.0 permission for those portions is retained. See RIGHTS.md. This update does not clear third-party data rights, authorize publication or constitute a submission attestation.
+`Challenge.lean` independently specifies the Fourier convention, cost, admissible class and ratio set. Its intentional theorem placeholders are specifications. `Solution.lean` proves the eight compared contracts in `comparator.json` using the accompanying implementation modules. Only the standard three Lean axioms are permitted. The project pins Lean 4.36.0, Mathlib and its transitive dependencies. See [VALIDATION.md](VALIDATION.md) for the two successful clean Work 16 R2 replays using Comparator, Lean, NanoDa and con-ron. The latter accepted 54,184 declarations in each run, including dependencies. This packaging revision has not run new kernels. External verification and independent human review of this upper-bound result are not yet recorded.
 
-The project uses Lean 4.36.0 and the committed Mathlib and transitive dependency pins. Challenge.lean and Solution.lean, comparator.json, the proof graph and all proof files are unchanged. See VALIDATION.md for actual Work 16 kernel checks. The exact public commit must be identified only after rights and author release approval; no commit or external verdict is implied by this draft.
+To check file integrity from the repository root, use:
 
-Palomar's offline build requires all needed source or compliant pinned dependencies. The complete staging tree includes 48 CGL-derived modules; the upstream raw file and Julia program are excluded. See RIGHTS.md. Do not treat the SPDX label as permission over third-party numerical material. No new author attestation has been made. V3 is registered separately.
+```sh
+sha256sum -c SHA256SUMS
+sha256sum -c FROZEN_SOURCE_SHA256SUMS
+```
+
+The frozen source manifest is unchanged from the verified R2 archive. For mechanical reproduction use the pinned public dependency versions and a host that supports Lean Comparator's sandbox. See the [Palomar submission instructions](https://palomar-registry.org/how-to-submit) for the external verification procedure. The previously registered EP1 lower bound is a separate result, [PALOMAR-2026-11-30-000042 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000042&version=1).
+
+## Numerical provenance and licensing
+
+The numerical witness is credited to Andrés Chirre, Felipe Gonçalves and David de Laat, arXiv:1810.08843v2, ancillary `Z-40.txt`, and the upper endpoint to Carneiro, Milinovich and Ramos. The full certificate includes the exact rational representation of the first 41 × 41 matrix and its radius, and independently calculated verification data. It does not include the upstream raw file or Julia software. See [RIGHTS.md](RIGHTS.md) for the scope of author-owned Apache-2.0 and CC BY 4.0 grants, the source attribution, and the outstanding third-party rights uncertainty. Historical notices refer to earlier distributions and remain unmodified. No third-party redistribution permission or endorsement is asserted.
+
+The author has directed the research and selected its scope. AI assistance and review limitations are described in `formalization.yaml`. The owner must make the public release decision and personally complete any registry submission declarations.
