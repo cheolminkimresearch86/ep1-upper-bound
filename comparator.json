@@ -1,0 +1,20 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "EP1Upper.transform_spec",
+    "EP1Upper.cost_spec",
+    "EP1Upper.admissible_spec",
+    "EP1Upper.ratios_spec",
+    "EP1Upper.normalized_witness",
+    "EP1Upper.ratios_nonempty",
+    "EP1Upper.ratios_bdd",
+    "EP1Upper.infimum_upper"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

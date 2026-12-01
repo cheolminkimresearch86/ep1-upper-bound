@@ -1,0 +1,123 @@
+# 2026-12-01 KST: Author-owned documentation and metadata additionally licensed under Apache-2.0; see RIGHTS.md. Third-party rights unchanged.
+# PRIVATE DRAFT: confirm third-party numerical data rights and author release/attestation before submission.
+version: v0.4
+project:
+  name: A certified CGL Schwartz witness for the strict EP1 upper bound
+  description: There exists a real Schwartz test h on the line in the full EP1 class with h(0) = 1 and
+    C(h) < 6604/5000. Consequently the ratio set is nonempty, bounded below and has infimum strictly below
+    1.3208.
+  authors:
+  - Cheolmin Kim
+  license: Apache-2.0
+  responsible_maintainers:
+  - Cheolmin Kim
+classification:
+  arxiv:
+  - math.CA
+  - math.NT
+  msc2020:
+  - 42A38
+  - 11M26
+sources:
+- title: Selected Pair Energy and Simple Critical-Line Zeros of Finite Linear Combinations of Dirichlet
+    L-Functions
+  authors:
+  - Cheolmin Kim
+  type: manuscript
+  relationship: formalizes
+  location: Appendix A, EP1 upper endpoint. Manuscript v0.2.4 (unpublished at preparation).
+- title: Fourier optimization and Montgomery’s pair correlation conjecture
+  authors:
+  - Emanuel Carneiro
+  - Micah B. Milinovich
+  - Antonio Pedro Ramos
+  id: doi:10.1090/mcom/3990
+  type: article
+  relationship: formalizes
+  location: EP1, Lemma 14 and Proposition 15.
+- title: Pair correlation estimates for the zeros of the zeta function via semidefinite programming
+  authors:
+  - Andrés Chirre
+  - Felipe Gonçalves
+  - David de Laat
+  id: arXiv:1810.08843v2
+  type: article
+  relationship: adapts
+  location: Published test and ancillary Z-40.txt, https://arxiv.org/src/1810.08843v2/anc/Z-40.txt.
+related_formalizations: []
+status:
+  scope: 'Work 16 R2 frozen source: two local clean builds from zero project objects (including actual
+    Drive-returned frozen source) verified 84 implementation modules plus the independent Challenge, 8
+    Comparator contracts, Lean, NanoDa and con-ron; each con-ron run accepted 54,184 declarations including
+    dependencies. The original proof scope and permitted axioms are unchanged. Historical Work 13 verification
+    is separate. A/B external registry acceptance and independent human review remain pending.'
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    models:
+    - GPT
+    - Claude
+    - Gemini
+    framework: Lean 4, Mathlib, Python; OpenAI Codex
+    tool_setup: The human author directed the project and selected its scope. GPT, Claude and Gemini assisted
+      mathematical work and critical review across the project; Codex assisted Lean formalization, numerical
+      certification, verification and manuscript preparation. Per-lemma model attribution, exact versions
+      for all sessions, token counts and total expenditure were not recorded. The author must confirm
+      their personal review and responsibilities before submission. Work 16 performed module-system porting
+      and two local clean three-kernel replays; Work 17 prepares source-preserving release materials.
+      No new proof run in Work 17.
+  spend_usd: not tracked
+fidelity:
+  divergences: For a continuous, even, nonnegative, integrable real h on the real line, set ĥ(u) = ∫
+    h(x)exp(−2πixu)dx and require ĥ(u) ≤ 0 for |u| ≥ 1. Write C(h) = ĥ(0) + ∫_[−1,1] |u|ĥ(u)du. C₁
+    is the infimum of C(h)/h(0) among those h with h(0) > 0. Chirre, Gonçalves and de Laat supplied the
+    test. Carneiro, Milinovich and Ramos applied it to EP1. This entry certifies the witness in Lean and
+    its membership in the full admissible class. It does not claim a new upper bound.
+review:
+  status: self-assessed
+  reviewers: []
+  notes: Self-assessed, with recorded local machine checks and source preservation. No independent human
+    proof-step audit, priority certification or Palomar verdict is claimed. Author must personally confirm
+    responsibility and submission declarations. This is a private submission draft pending rights and
+    release approval.
+alignment:
+  statements:
+  - source: Real part of the Fourier integral with exp(−2πixu).
+    lean: EP1Upper.transform_spec
+    module: Solution
+    status: adapted
+  - source: Value at zero of the transform plus its weighted closed-band integral.
+    lean: EP1Upper.cost_spec
+    module: Solution
+    status: adapted
+  - source: The precise admissibility conditions in the displayed statement.
+    lean: EP1Upper.admissible_spec
+    module: Solution
+    status: adapted
+  - source: Membership of the ratio set is equivalent to an admissible witness with strictly positive
+      h(0).
+    lean: EP1Upper.ratios_spec
+    module: Solution
+    status: adapted
+  - source: Existence of the normalized Schwartz witness of strict cost below 6604/5000.
+    lean: EP1Upper.normalized_witness
+    module: Solution
+    status: adapted
+  - source: The positive-denominator ratio set is nonempty.
+    lean: EP1Upper.ratios_nonempty
+    module: Solution
+    status: adapted
+  - source: The positive-denominator ratio set has a lower bound.
+    lean: EP1Upper.ratios_bdd
+    module: Solution
+    status: adapted
+  - source: The strict upper bound holds for the infimum over the full admissible class.
+    lean: EP1Upper.infimum_upper
+    module: Solution
+    status: adapted

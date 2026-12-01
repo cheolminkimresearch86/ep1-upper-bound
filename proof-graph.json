@@ -1,0 +1,349 @@
+{
+  "Solution": [
+    "EP1UpperPublic",
+    "W10CGLUpper"
+  ],
+  "EP1UpperPublic": [],
+  "W10CGLUpper": [
+    "W10CGLNormalizedForm",
+    "W10CGLSignProfile"
+  ],
+  "W10CGLNormalizedForm": [
+    "W10CGLPhysicalIdentity"
+  ],
+  "W10CGLPhysicalIdentity": [
+    "W10CGLWitness",
+    "W10CGLSchwartz"
+  ],
+  "W10CGLWitness": [
+    "W10CGLWave",
+    "W10CGLWitnessIntegrability",
+    "W10EPWitnessFourier"
+  ],
+  "W10CGLWave": [
+    "W10CGLMatrixFourier",
+    "W10CGLStrictCost",
+    "W10CGLNorm",
+    "W8GaussianProfile"
+  ],
+  "W10CGLMatrixFourier": [
+    "W10CGLGramFourier"
+  ],
+  "W10CGLGramFourier": [
+    "W10CGLActualFourier"
+  ],
+  "W10CGLActualFourier": [
+    "W10CGLFourier",
+    "W10CGLData",
+    "W10CGLGram"
+  ],
+  "W10CGLFourier": [
+    "W8GaussianHorner",
+    "W8BernsteinCheck"
+  ],
+  "W8GaussianHorner": [
+    "W8GaussianFourier",
+    "W8Bernstein"
+  ],
+  "W8GaussianFourier": [],
+  "W8Bernstein": [],
+  "W8BernsteinCheck": [
+    "W8Bernstein"
+  ],
+  "W10CGLData": [],
+  "W10CGLGram": [
+    "W10CGLSourceCheck"
+  ],
+  "W10CGLSourceCheck": [
+    "W10CGLData"
+  ],
+  "W10CGLStrictCost": [
+    "W10CGLIntegralBound",
+    "W8Cost"
+  ],
+  "W10CGLIntegralBound": [
+    "W10CGLSlackIdentity",
+    "W10CGLMomentIntegral"
+  ],
+  "W10CGLSlackIdentity": [
+    "W10CGLMomentData",
+    "W10CGLActualFourier",
+    "W10CGLSlack"
+  ],
+  "W10CGLMomentData": [
+    "W10CGLSourceCheck",
+    "W8CostPrimitive",
+    "W8BernsteinCheck"
+  ],
+  "W8CostPrimitive": [
+    "W8Cost",
+    "W8GaussianData"
+  ],
+  "W8Cost": [
+    "W8Bernstein"
+  ],
+  "W8GaussianData": [
+    "W8Bernstein"
+  ],
+  "W10CGLSlack": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLMomentIntegral": [
+    "W10CGLMomentData"
+  ],
+  "W10CGLNorm": [
+    "W10EPFourCore",
+    "W8Cost"
+  ],
+  "W10EPFourCore": [],
+  "W8GaussianProfile": [
+    "W8Cost",
+    "W8GaussianData"
+  ],
+  "W10CGLWitnessIntegrability": [
+    "W10CGLNorm",
+    "W10CGLStrictCost",
+    "W8GaussianProfile"
+  ],
+  "W10EPWitnessFourier": [
+    "W10EPInfimum"
+  ],
+  "W10EPInfimum": [
+    "W10EPDensity"
+  ],
+  "W10EPDensity": [
+    "W10EPFirstStage",
+    "W10EPSecondCost"
+  ],
+  "W10EPFirstStage": [
+    "W10EPKernels",
+    "W10EPBandCost"
+  ],
+  "W10EPKernels": [
+    "W10EPFourCore",
+    "W10EPApprox"
+  ],
+  "W10EPApprox": [],
+  "W10EPBandCost": [],
+  "W10EPSecondCost": [
+    "W10EPBandCost"
+  ],
+  "W10CGLSchwartz": [
+    "W10CGLWave"
+  ],
+  "W10CGLSignProfile": [
+    "W10CGLWave",
+    "W10CGLRealSigns"
+  ],
+  "W10CGLRealSigns": [
+    "W10CGLPencil",
+    "W10CGLSignQL",
+    "W10CGLSignQU",
+    "W10CGLSignP"
+  ],
+  "W10CGLPencil": [
+    "W10CGLActualFourier",
+    "W8CostMachin"
+  ],
+  "W8CostMachin": [
+    "W8Cost"
+  ],
+  "W10CGLSignQL": [
+    "W10CGLSignQLCells00",
+    "W10CGLSignQLCells01",
+    "W10CGLSignQLCells02",
+    "W10CGLSignQLCells03",
+    "W10CGLSignQLCells04",
+    "W10CGLSignQLCells05",
+    "W10CGLSignQLCells06",
+    "W10CGLSignQLCells07",
+    "W10CGLSignQLCells08",
+    "W10CGLSignQLCells09",
+    "W10CGLSignQLCells10",
+    "W10CGLSignQLCells11",
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells00": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells01": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells02": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells03": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells04": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells05": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells06": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells07": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells08": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells09": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells10": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQLCells11": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQU": [
+    "W10CGLSignQUCells00",
+    "W10CGLSignQUCells01",
+    "W10CGLSignQUCells02",
+    "W10CGLSignQUCells03",
+    "W10CGLSignQUCells04",
+    "W10CGLSignQUCells05",
+    "W10CGLSignQUCells06",
+    "W10CGLSignQUCells07",
+    "W10CGLSignQUCells08",
+    "W10CGLSignQUCells09",
+    "W10CGLSignQUCells10",
+    "W10CGLSignQUCells11",
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells00": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells01": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells02": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells03": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells04": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells05": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells06": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells07": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells08": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells09": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells10": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignQUCells11": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignP": [
+    "W10CGLSignPCells00",
+    "W10CGLSignPCells01",
+    "W10CGLSignPCells02",
+    "W10CGLSignPCells03",
+    "W10CGLSignPCells04",
+    "W10CGLSignPCells05",
+    "W10CGLSignPCells06",
+    "W10CGLSignPCells07",
+    "W10CGLSignPCells08",
+    "W10CGLSignPCells09",
+    "W10CGLSignPCells10",
+    "W10CGLSignPCells11",
+    "W10CGLSignPCells12",
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells00": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells01": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells02": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells03": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells04": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells05": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells06": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells07": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells08": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells09": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells10": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells11": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ],
+  "W10CGLSignPCells12": [
+    "W10CGLData",
+    "W8BernsteinCheck"
+  ]
+}
