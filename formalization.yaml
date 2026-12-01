@@ -50,7 +50,7 @@ status:
     Drive-returned frozen source) verified 84 implementation modules plus the independent Challenge, 8
     Comparator contracts, Lean, NanoDa and con-ron; each con-ron run accepted 54,184 declarations including
     dependencies. The original proof scope and permitted axioms are unchanged. Historical Work 13 verification
-    is separate. External registry acceptance and independent human review remain pending.'
+    is separate. External registry acceptance and independent human review remain pending. Work 18 standard Lake Solution build passed locally on 2026-12-01 KST (84/84 project modules, exit 0); external verification remains separate.'
   sorry_count: 0
   sorry_in_definitions: 0
   axioms:
@@ -71,7 +71,7 @@ automation:
       for all sessions, token counts and total expenditure were not recorded. The author must confirm
       their personal review and responsibilities before submission. Work 16 performed module-system porting
       and two local clean three-kernel replays; Work 17 prepared source-preserving release materials.
-      No new proof run in Work 17.
+      No new proof run in Work 17. Work 18 verified the repaired standard Lake build locally (exit 0, 84/84 project modules, 601.916 seconds); all candidate input hashes were preserved. No new three-kernel run; external registry verdict remains pending.
   spend_usd: not tracked
 fidelity:
   divergences: For a continuous, even, nonnegative, integrable real h on the real line, set ĥ(u) = ∫

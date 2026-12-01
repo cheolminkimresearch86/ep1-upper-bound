@@ -10,10 +10,14 @@ To check file integrity from the repository root, use:
 
 ```sh
 sha256sum -c SHA256SUMS
-sha256sum -c FROZEN_SOURCE_SHA256SUMS
+sha256sum -c REGISTRY_SOURCE_SHA256SUMS
 ```
 
-The frozen source manifest is unchanged from the verified R2 archive. For mechanical reproduction use the pinned public dependency versions and a host that supports Lean Comparator's sandbox. See the [Palomar submission instructions](https://palomar-registry.org/how-to-submit) for the external verification procedure. The previously registered EP1 lower bound is a separate result, [PALOMAR-2026-11-30-000042 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000042&version=1).
+The historical `FROZEN_SOURCE_SHA256SUMS` remains unchanged from the verified R2 archive; its original Lake configuration is superseded by the registry build configuration. `REGISTRY_SOURCE_SHA256SUMS` binds the current versions of those same source paths, with only `lakefile.toml` changed. All Lean files and theorem contracts are byte-identical to R2. For mechanical reproduction use the pinned public dependency versions and a host that supports Lean Comparator's sandbox. See the [Palomar submission instructions](https://palomar-registry.org/how-to-submit) for the external verification procedure. The previously registered EP1 lower bound is a separate result, [PALOMAR-2026-11-30-000042 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000042&version=1).
+
+## Lake build configuration repair
+
+The previous A submission (run 46558998243) stopped in the Solution build before the external kernels ran: Lake did not recognize `EP1UpperPublic`. The build-configuration repair registers all 83 supporting modules in a declarative Lake library and retains independent Challenge and Solution targets. The existing Mathlib lock and every Lean source are unchanged. Static module and checksum checks passed. Work 18 ran the pinned standard `lake build Solution` from zero project objects on 2026-12-01 KST: exit 0, 84/84 expected project modules, 601.916 seconds. All 109 candidate input files retained their SHA-256 hashes. The independent Challenge was not built by this target. No new three-kernel run or external registry acceptance is claimed.
 
 ## Numerical provenance and licensing
 
